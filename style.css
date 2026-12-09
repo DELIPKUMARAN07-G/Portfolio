@@ -102,7 +102,7 @@ a:hover { color: var(--accent-dark); }
 
 .nav__links a {
   position: relative;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--muted);
   padding-block: 6px;
